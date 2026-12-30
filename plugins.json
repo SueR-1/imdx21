@@ -1,0 +1,23 @@
+[
+    {
+        "url":  "https://raw.githubusercontent.com/SueR-1/imdx21/main/IMDbSu.cs3",
+        "status":  1,
+        "version":  18,
+        "name":  "IMDbSu",
+        "internalName":  "IMDbSu",
+        "authors":  [
+                        "SueR-1"
+                    ],
+        "description":  "IMDb listeleri (Cinemeta), imdb.su / vaplayer oynatıcısı ve Türkçe kaynak köprüsü ile film ve dizi izle",
+        "fileSize":  51785,
+        "repositoryUrl":  "https://github.com/SueR-1/imdx21",
+        "language":  "en",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://www.google.com/s2/favicons?sz=64\u0026domain=imdb.com",
+        "apiVersion":  1,
+        "fileHash":  "sha256-d7cd97fafb3a8ca5fdf81f5d7ac4ff6ada25294fbf39f2843a0bc121658c7053"
+    }
+]
